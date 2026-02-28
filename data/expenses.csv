@@ -1,0 +1,42 @@
+date,category,amount,type
+2026-01-01,Hostel Fee,5000,Expense
+2026-01-03,Food,3200,Expense
+2026-01-05,Travel,800,Expense
+2026-01-10,Stipend,6000,Income
+2026-01-15,Internet,700,Expense
+2026-01-20,Shopping,1200,Expense
+
+2026-02-01,Hostel Fee,5000,Expense
+2026-02-04,Food,3500,Expense
+2026-02-07,Travel,600,Expense
+2026-02-12,Freelance,4000,Income
+2026-02-16,Electricity,900,Expense
+2026-02-22,Shopping,2500,Expense
+
+2026-03-01,Hostel Fee,5000,Expense
+2026-03-03,Food,3300,Expense
+2026-03-06,Travel,750,Expense
+2026-03-10,Stipend,6000,Income
+2026-03-14,Books,1800,Expense
+2026-03-21,Internet,700,Expense
+
+2026-04-01,Hostel Fee,5000,Expense
+2026-04-05,Food,3600,Expense
+2026-04-09,Travel,900,Expense
+2026-04-12,Freelance,4500,Income
+2026-04-18,Electricity,1200,Expense
+2026-04-25,Medical,1500,Expense
+
+2026-05-01,Hostel Fee,5000,Expense
+2026-05-04,Food,3800,Expense
+2026-05-08,Travel,700,Expense
+2026-05-10,Stipend,6000,Income
+2026-05-16,Shopping,3000,Expense
+2026-05-22,Internet,700,Expense
+
+2026-06-01,Hostel Fee,5000,Expense
+2026-06-03,Food,4000,Expense
+2026-06-07,Travel,850,Expense
+2026-06-11,Freelance,5000,Income
+2026-06-15,Electricity,1300,Expense
+2026-06-20,Emergency,2500,Expense

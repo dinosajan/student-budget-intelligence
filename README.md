@@ -1,0 +1,1 @@
+A Python-based financial analytics system for students that analyzes spending patterns,visualizes trends,detects anomalies, and predicts future expenses using machine learning.
